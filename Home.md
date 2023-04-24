@@ -2,6 +2,6 @@
 
 Cash Flow is a system for cashiers to manage their cash flow and for traders to get statistical data to support decision making.
 
-- [Architecture](#Architecture)
-- [Business](#Business)
-- [Requirements](#requirements)
+- [Architecture](https://github.com/sorianopeverari/cash-flow/wiki/Architecture)
+- [Business](https://github.com/sorianopeverari/cash-flow/wiki/Business)
+- [Requirements](https://github.com/sorianopeverari/cash-flow/wiki/Requirements)
