@@ -8,7 +8,7 @@
 
 # Deployment Diagram
 
-![Deployment](https://raw.githubusercontent.com/sorianopeverari/cash-flow/features/wikidocs/docs/architecture/imagesimages/Deployment.png)
+![Deployment](https://raw.githubusercontent.com/sorianopeverari/cash-flow/features/wikidocs/docs/architecture/images/Deployment.png)
 
 # MER - RDS
 
