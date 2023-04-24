@@ -1,19 +1,19 @@
 # Component Diagram
 
-![Component](images/Component.png)
+![Component](https://raw.githubusercontent.com/sorianopeverari/cash-flow/features/wikidocs/docs/architecture/images/Component.png)
 
 # Model Domain
 
-![Domain](images/Domain.png)
+![Domain](https://raw.githubusercontent.com/sorianopeverari/cash-flow/features/wikidocs/docs/architecture/images/Domain.png)
 
 # Deployment Diagram
 
-![Deployment](images/Deployment.png)
+![Deployment](https://raw.githubusercontent.com/sorianopeverari/cash-flow/features/wikidocs/docs/architecture/imagesimages/Deployment.png)
 
 # MER - RDS
 
-![MER-RDS](images/MER-RDS.png)
+![MER-RDS](https://raw.githubusercontent.com/sorianopeverari/cash-flow/features/wikidocs/docs/architecture/images/MER-RDS.png)
 
 # MER - DW
 
-![MER-DW](images/MER-DW.png)
+![MER-DW](https://raw.githubusercontent.com/sorianopeverari/cash-flow/features/wikidocs/docs/architecture/images/MER-DW.png)
